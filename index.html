@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login form</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <section class="login-page">
+      <div class="login-header">
+        <h2>Welcome back</h2>
+        <p>Don't have an account? <a href="#">Sign up</a></p>
+      </div>
+
+      <div class="login-card">
+        <form class="login-form" action="">
+          <div class="field">
+            <label for="username">Username or email</label>
+            <input type="text" id="username" />
+          </div>
+
+          <div class="field">
+            <label for="password">Password</label>
+            <input type="password" id="password" />
+          </div>
+
+          <div class="form-row">
+            <label class="check">
+              <input type="checkbox" id="remember" />
+              <span>Remember me</span>
+            </label>
+            <a class="muted" href="#">Forgot password?</a>
+          </div>
+
+          <button class="btn-primary" type="submit">Log in</button>
+
+          <div class="divider">Or continue with</div>
+
+          <div class="providers">
+            <button class="btn-ghost" type="button">Google</button>
+            <button class="btn-ghost" type="button">Facebook</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </body>
+</html>

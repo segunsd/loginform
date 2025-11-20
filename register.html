@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration form</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <section class="login-page">
+      <div class="login-header">
+        <h2>Create your account</h2>
+        <p>Join us to start your journey.</p>
+      </div>
+
+      <div class="login-card">
+        <form class="login-form" action="">
+          <div class="field">
+            <label for="fullname">Full name</label>
+            <input
+              type="text"
+              id="fullname"
+              placeholder="Enter your full name"
+            />
+          </div>
+
+          <div class="field">
+            <label for="email">Email address</label>
+            <input
+              type="email"
+              id="email"
+              placeholder="Enter your email address"
+            />
+          </div>
+
+          <div class="field">
+            <label for="password">Password</label>
+            <input
+              type="password"
+              id="password"
+              placeholder="Enter your password"
+            />
+          </div>
+
+          <div class="field">
+            <label for="password">Confirm password</label>
+            <input
+              type="password"
+              id="password"
+              placeholder="Confirm your password"
+            />
+          </div>
+
+          <div class="form-row">
+            <label class="check">
+              <input type="checkbox" id="remember" />
+              <span
+                ><p>
+                  I agree to the <a href="#">Terms and Conditions</a>
+                </p></span
+              >
+            </label>
+          </div>
+
+          <button class="btn-primary" type="submit">Create account</button>
+
+          <div class="divider">Or continue with</div>
+
+          <div class="providers">
+            <button class="btn-ghost" type="button">Google</button>
+            <button class="btn-ghost" type="button">Facebook</button>
+          </div>
+
+          <div class="login-header">
+            <p>Already have an account? <a href="#">Sign in</a></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </body>
+</html>
